@@ -103,7 +103,7 @@ const Footer = () => {
           <div className="flex gap-5 mb-4 items-center">
 
             <a 
-              href="https://www.facebook.com/share/18PzygQMuN/"
+              href="https://www.facebook.com/share/18AQRqC6ut/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -116,7 +116,7 @@ const Footer = () => {
             </a>
 
             <a 
-              href="https://www.instagram.com/_shivam__1901?igsh=ejBqbXI3bnpyNXo1"
+              href="https://www.instagram.com/starx.innovations?igsh=OGl6YTcyYnZ0OHo1"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -127,9 +127,8 @@ const Footer = () => {
                 alt="instagram"
               />
             </a>
-
             <a 
-              href="https://x.com/shivambehera12"
+              href="https://x.com/starxinnovation"
               target="_blank"
               rel="noopener noreferrer"
             >
